@@ -4,6 +4,7 @@
 2. [Git과 SVN](#2-Git과-SVN)
 3. [Workflow](#3-Workflow)
 4. [Git 기초 문법](#4-Git-기초-문법)
+5. [유용한 사이트](#유용한-사이트)
 ---------------------------------------------
 ## 1. Git과 GitHub
 
@@ -256,5 +257,5 @@ git checkout -b [브랜치명] [원격 브랜치 명]
 # status를 st만 쳐도 사용가능하게 한다.
 git config --global alias.st status
 ```
-### 4.10 유용한 사이트
+## 5. 유용한 사이트
 - [git pro](https://git-scm.com/book/ko/v2)
