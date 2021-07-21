@@ -16,11 +16,11 @@
 ## 3. Git Workflow
 
 ​                                 <local>																						<remote>
-working directory 	| 			staging area			| 	.git directory 				|	.git directory
-​                				--add-->   							--commit-->           				--push-->
-​								<--------------------checkout------------------        					<--pull--
-​										untracked 	| 	tracked
-​																	modify |unmodify
+working directory 	| 	            staging area    	         | 	.git directory 				|	.git directory
+​                    --add-->               --commit-->           			                             --push-->
+​	                  <--------------------checkout------------------        				     <--pull--
+​			    untracked 	|   tracked
+​					    modify |unmodify
 
 ## 4. Git 기초 문법
 
