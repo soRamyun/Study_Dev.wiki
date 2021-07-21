@@ -41,7 +41,11 @@
 ```
 int ia;
 
-printf("int = %d", sizeof(int));
+printf("char = %d\n", sizeof(char));
+printf("int = %d\n", sizeof(int));
+printf("float = %d\n", sizeof(float));
+printf("double = %d\n", sizeof(double));
+
 printf("ia = %d", sizeof(ia));
 ```
 
