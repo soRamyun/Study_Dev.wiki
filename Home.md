@@ -4,6 +4,6 @@
 ## 목록
 
 
-1. [Git 기초](/soRamyun/Study_Dev/wiki/Git).
+1. [Git 기초](/soRamyun/Study_Dev/wiki/Git)
 2. 
 
