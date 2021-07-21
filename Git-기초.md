@@ -1,10 +1,12 @@
 # Git에 대하여
 ## 목차
-1. [Git과 GitHub](1.-#Git과-GitHub)
+0. [test](#a)
+1. [Git과 GitHub](#1.-Git과-GitHub)
 2. [Git과 SVN](#2.-Git과-SVN)
 3. [Workflow](#3.-Workflow)
 4. [Git 기초 문법](#4.-Git-기초-문법)
 ---------------------------------------------
+## a
 ## 1. Git과 GitHub
 
 - Git은 형상관리도구(버전 관리 시스템) 중 하나이다.
