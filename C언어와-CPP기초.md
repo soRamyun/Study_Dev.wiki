@@ -14,7 +14,7 @@
 
    1.5 [bit 연산](#15-bit-연산)
 
-   1.6 [Parameter와 Argument](#16-Parameter와 Argument)
+   1.6 [Parameter와 Argument](#16-Parameter와-Argument)
 
    1.7 [헝가리안 표기법](#17-헝가리안-표기법)
 
