@@ -1,6 +1,6 @@
 # Git에 대하여
 ## 목차
-[Git과 GitHub](# 1. Git과 GitHub)
+[1. Git과 GitHub](# 1. Git과 GitHub)
 ## 1. Git과 GitHub
 
 - Git은 형상관리도구(버전 관리 시스템) 중 하나이다.
