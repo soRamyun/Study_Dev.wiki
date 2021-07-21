@@ -27,6 +27,7 @@
 - Byte - 8bit
 
 #### 1.2 자료형
+<img src="https://t1.daumcdn.net/cfile/tistory/2636724C5783428411" width="450px" height="300px" title="Git Workflow" alt="Git Workflow"></img><br/>
 
 - 임베디드시스템에서는 실수형에서 double을 많이 사용.
 
