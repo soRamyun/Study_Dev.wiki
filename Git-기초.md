@@ -1,6 +1,10 @@
 # Git에 대하여
 ## 목차
 1. [Git과 GitHub](#1.-Git과-GitHub)
+2. [Git과 SVN](#2.-Git과-SVN)
+3. [Workflow](#3.-Workflow)
+4. [Git 기초 문법](#4.-Git-기초-문법)
+---------------------------------------------
 ## 1. Git과 GitHub
 
 - Git은 형상관리도구(버전 관리 시스템) 중 하나이다.
@@ -14,7 +18,7 @@
 - SVN은 하나의 저장소를 가지고 모든 사용자가  작업을 수행.
 - Git은 분산형 관리 시스템으로 서버저장소와 사용자의 저장소를 독립적으로 가져갈 수 있다.
 
-## 3. Git Workflow
+## 3. Workflow
 
 <img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2F0J7mY%2FbtqEDSbcba0%2FHLkzIo3MgEr4ZzMKWrOS21%2Fimg.jpg" width="450px" height="300px" title="Git Workflow" alt="Git Workflow"></img><br/>
 
@@ -24,7 +28,7 @@
 
 -------------------------------------------------------
 
-#### 4.1.1 최조 user,  email 설정
+#### 4.1.1 최초 user,  email 설정
 
 ```
 # user_name에 공백이 있을 시 "user name" 
