@@ -1,7 +1,7 @@
 # Git에 대하여
 ## 목차
 0. [test](#a)
-1. [Git과 GitHub](#1.-Git과-GitHub)
+1. [Git과 GitHub](#Git과-GitHub)
 2. [Git과 SVN](#2.-Git과-SVN)
 3. [Workflow](#3.-Workflow)
 4. [Git 기초 문법](#4.-Git-기초-문법)
