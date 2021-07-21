@@ -6,17 +6,17 @@
 
    1.1 [비트표현](#11-비트표현)
 
-   1.2 [자료형](#자료형)
+   1.2 [자료형](#12-자료형)
 
-   1.3 [sizeof](#sizeof)
+   1.3 [sizeof](#13-sizeof)
 
-   1.4 [Type Casting](#Type-Casting)
+   1.4 [Type Casting](#14-Type-Casting)
 
-   1.5 [bit 연산](#bit-연산)
+   1.5 [bit 연산](#15-bit-연산)
 
-   1.6 [Parameter와 Argument](#Parameter와 Argument)
+   1.6 [Parameter와 Argument](#16-Parameter와 Argument)
 
-   1.7 [헝가리안 표기법](#헝가리안-표기법)
+   1.7 [헝가리안 표기법](#17-헝가리안-표기법)
 
 ## 1. 자료구조와 이해
 
