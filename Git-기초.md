@@ -1,5 +1,5 @@
 # Git에 대하여
-## 목차
+## 0. 목차
 1. [Git과 GitHub](#1-Git과-GitHub)
 2. [Git과 SVN](#2-Git과-SVN)
 3. [Workflow](#3-Workflow)
