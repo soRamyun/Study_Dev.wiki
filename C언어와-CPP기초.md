@@ -27,9 +27,8 @@
 - Byte - 8bit
 
 #### 1.2 자료형
-<img src="https://t1.daumcdn.net/cfile/tistory/2636724C5783428411" title="Data Type" alt="Data Type"></img><br/>
-
-[출처](https://lovelyoverflow.tistory.com/15)
+<img src="https://t1.daumcdn.net/cfile/tistory/2636724C5783428411" title="Data Type" alt="Data Type"></img>
+[출처](https://lovelyoverflow.tistory.com/15)<br/>
 
 - 임베디드시스템에서는 실수형에서 double을 많이 사용.
 
