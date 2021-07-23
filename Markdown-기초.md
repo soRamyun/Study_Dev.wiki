@@ -4,7 +4,8 @@
 
 1. [MarkDown 이란](#1-Markdown이란)
 2. [MarkDown 사용법](#2-Mardown-사용법)
-3. [참고문서](#3-참고문서)
+3. [에디터](#3-에디터)
+4. [참고문서](#4-참고문서)
 
 ## 1. Markdown이란
 
@@ -120,8 +121,11 @@ Link :  <http://example.com/>
 # %
 <img src="/path/to/img.jpg" width="40%" height="30%" title="px(픽셀) 크기 설정" alt="RubberDuck"></img>
 ```
+### 3. 에디터
 
-### 3. 참고문서
+- Typora, Atom등이 있다.
+
+### 4. 참고문서
 
 [[공통] 마크다운 markdown 작성법](https://gist.github.com/ihoneymon/652be052a0727ad59601)
 
