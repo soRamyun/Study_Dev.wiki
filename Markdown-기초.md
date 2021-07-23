@@ -123,7 +123,7 @@ Link :  <http://example.com/>
 ```
 ### 3. 에디터
 
-- Typora, Atom등이 있다.
+- 에디터를 사용하면 gitHub Wiki와는 다르게 바로 Markdown이 적용된 문서로 볼 수 있다는 장점이 있다. 종류로는 Typora, Atom등이 있다.
 
 ### 4. 참고문서
 
