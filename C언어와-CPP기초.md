@@ -18,7 +18,7 @@
 
 2. [연산](#2-연산)
    
-2.1 [사칙연산과 Saturation](#21-사칙연산과-Saturation)
+   2.1 [사칙연산과 Saturation](#21-사칙연산과-Saturation)
 
    2.2 [bit 연산](#22-bit-연산)
 
