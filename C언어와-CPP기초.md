@@ -12,7 +12,7 @@
 
    1.4 [Type Casting](#14-Type-Casting)
 
-   1.5 [Parameter와 Argument](#15-Parameter와 Argument)
+   1.5 [Parameter와 Argument](#15-Parameter와-Argument)
 
    1.6 [헝가리안 표기법](#16-헝가리안-표기법)
 
@@ -305,4 +305,4 @@ Hex값 : 0xF6
 
 [자료형](https://lovelyoverflow.tistory.com/15)
 
-[[C언어] 출력 형식 총정리](
+[[C언어] 출력 형식 총정리](https://reakwon.tistory.com/169)
