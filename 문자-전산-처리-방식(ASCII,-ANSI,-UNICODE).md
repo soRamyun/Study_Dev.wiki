@@ -2,7 +2,6 @@
 
 ## 1. ASCII 
 
-- ASCII Table 
   <img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=http%3A%2F%2Fcfile1.uf.tistory.com%2Fimage%2F2704094E52695030217D71" title="ASCII Table"></img>
 - **ASCII** (**A**merican **S**tandard **C**ode for **I**nformation **I**nterchange, 미국 정보 교환 표준 부호)로 아스키라고 읽는다.
 - 7bit 부호체계로 128개의 부호가 사용횐다. 이는 영문 키보드로 입력할 수 있는 모든 기호들이 할당되어있다.
