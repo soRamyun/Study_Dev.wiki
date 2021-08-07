@@ -120,5 +120,5 @@ ASCII decimal : 97
 
 <a name="footnote_1">1</a>: [ 마션 장면 유튜브](https://www.youtube.com/watch?v=k-GH3mbvUro)
 
-<a name="footnote_2">2 </a>: [유니코드 U+A0000](https://ko.wikipedia.org/wiki/%EC%9C%A0%EB%8B%88%EC%BD%94%EB%93%9C_A000~AFFF)
+<a name="footnote_2">2 </a>: [유니코드 한글표 U+A0000](https://ko.wikipedia.org/wiki/%EC%9C%A0%EB%8B%88%EC%BD%94%EB%93%9C_A000~AFFF)
 
