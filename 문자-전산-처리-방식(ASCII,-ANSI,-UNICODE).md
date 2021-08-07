@@ -53,7 +53,7 @@ ASCII decimal : 97
   유니코드에서는 모든 평면이 0x0000부터 0xFFFF의 값을 가지고 있기 때문에 문자끼리 겹치는 현상이 발생하여 U+ 라는 기호에 평면 숫자를 붙이는 방식을 사용하게 되었다. ( 단, 0번 평면의 경우는 숫자를 붙이는 것을 생략)
 
   - U+B000 : 뀀
-- U+1B000 : ![img](https://blog.kakaocdn.net/dn/DqMr7/btqv7QN9l2T/aLX0rN1qZGAYZlkvSBkvRk/img.png)
+  - U+1B000 : ![img](https://blog.kakaocdn.net/dn/DqMr7/btqv7QN9l2T/aLX0rN1qZGAYZlkvSBkvRk/img.png)
 
 #### 3.2 유니코드 인코딩 종류
 
