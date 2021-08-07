@@ -11,7 +11,7 @@
    
    1.4 [Type Casting](#14-Type-Casting)
    
-   1.5 [Parameter와 Argument](#15-Parameter와 Argument)
+   1.5 [Parameter와 Argument](#15-Parameter와-Argument)
    
    1.6 [헝가리안 표기법](#16-헝가리안-표기법)
 
