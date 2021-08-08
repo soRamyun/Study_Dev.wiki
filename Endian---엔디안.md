@@ -30,7 +30,7 @@
 | -------- | ------ | ------- | -------- |
 | 12       | 34     | 56      | 78       |
 
-낮은주소                           높은주소																																																												 
+낮은주소																																																												   
 
 #### 2.2 Little Endian - 리틀 엔디안 
 
@@ -41,11 +41,13 @@
 | ----- | ----- | ----- | ----- |
 | 78    | 56    | 34    | 12    |
 
-낮은주소		    높은주소																																																										   
+낮은주소																																																										
 
 - bit는 저장순서가 왼쪽 -> 오른쪽이기 때문에 87654321로 저장되지 않는다. 
 
 #### 2.3 Big Endian VS Little Endian
+
+<img src = "https://blog.kakaocdn.net/dn/bKlfXd/btqCBwHKpmr/iUcwN47HTguBfdf9iwtpDK/img.png" width = "400"></img>
 
 - Big Endian
 
@@ -55,23 +57,21 @@
 - Little Endian 
 
   - 수학 연산 - 가장 낮은 자리 수에 있는 숫자를 계산해 보고 자리 올림수가 있는 지 없는지 판단하고 자리 올림수와 다음 숫자를 계산하기 때문에 Big Endian보다 빠르다.
-
-  ![image-20210808151354142](C:\Users\midem\AppData\Roaming\Typora\typora-user-images\image-20210808151354142.png)
-
-  ![image-20210808151423168](C:\Users\midem\AppData\Roaming\Typora\typora-user-images\image-20210808151423168.png)
-
+  
+  <img src = "https://blog.kakaocdn.net/dn/cFLsYh/btqCGQzgcBJ/LfV6jInCMeDQ2THzMx4vwK/img.png" width = "700"></img>
+  
+  <img src = "https://blog.kakaocdn.net/dn/JAvAs/btqCEPuh7HG/zBcKelJj1ANuAWeJV4SGEk/img.png" width = "700"></img>
+  
   - 타입형변환 
+
+    <img src = "https://blog.kakaocdn.net/dn/dCD23e/btqCAPWBOxk/YPdgCy0j4mkJh2MOaA3sgk/img.png" width = "300"></img>
 
 - CPU에 의한 Endian 방식
 
-  ![image-20210808151641776](C:\Users\midem\AppData\Roaming\Typora\typora-user-images\image-20210808151641776.png)
-
+<img src = "https://blog.kakaocdn.net/dn/lPTAK/btqCy3NiZ0a/EFkNmzVpNqonIX1SEkMPy0/img.png"></img>
 
 ## 참고자료
 
 [[Byte Order 바이트오터] 빅엔디안(Big Endian)과 리틀엔디안(little endian) - 1편](https://jhnyang.tistory.com/172)
 
 [[endian 2탄] 리틀엔디안 vs 빅엔디안, 각 엔디안방식의 장단점, NBO(network byte order), cpu별 엔디안 차이.](https://jhnyang.tistory.com/226)
-
-
-
