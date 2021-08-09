@@ -64,7 +64,7 @@
   
   - 타입형변환 
 
-    <img src = "https://blog.kakaocdn.net/dn/dCD23e/btqCAPWBOxk/YPdgCy0j4mkJh2MOaA3sgk/img.png" width = "300"></img>
+  <img src = "https://blog.kakaocdn.net/dn/dCD23e/btqCAPWBOxk/YPdgCy0j4mkJh2MOaA3sgk/img.png" width = "300"></img>
 
 - CPU에 의한 Endian 방식
 
