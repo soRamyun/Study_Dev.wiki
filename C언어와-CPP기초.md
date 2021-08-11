@@ -460,16 +460,16 @@ scanf("정수 a값을 입력하세요 : %d", &a);
 #### 4.1 if-else if-else
 
 ```c
-if(A < 30){
-    printf("A는 30미만이다.\n");
-}
-else if(20 <= A)
-{
+if(20 <= A){
    printf("A는 20이상이다.\n");
+}
+else if(10 <= A)
+{
+    printf("A는 10이상 20미만이다.\n");
 }
 else
 {
-    printf("A는 20미만이거나 30이상이다.\n");
+    printf("A는 10미만이다.\n");
 }
 ```
 
