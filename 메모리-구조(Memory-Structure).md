@@ -31,21 +31,21 @@
 
 const int constval = 30;							//(1)
 
-int uninitial; 										//(2)
-int initial = 30;									//(3)
+int uninitial; 									//(2)
+int initial = 30;								//(3)
 static int staticval = 70;							//(4)
 
-int function(){										//(5)
+int function(){									//(5)
     int functionval = 10;							//(5)
-    return 20;										//(5)
-}													//(5)
+    return 20;									//(5)
+}										//(5)
 
 int main(void)
 {
     int localval1 = 30;								//(6)
     int localval2 = 20;								//(7)	
     
-    char *arr = malloc(sizeof(char) * 10);			//(8)
+    char *arr = malloc(sizeof(char) * 10);			                //(8)
     
     return 0;
 }
