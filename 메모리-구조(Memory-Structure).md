@@ -2,7 +2,7 @@
 
 ## 1. 메모리 구조
 
-<img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FbeCUTJ%2FbtqURvZeZOL%2FqljL316sxeGux63nXoXPIk%2Fimg.png" width = "300px" title="Data structure" align="left"></img>
+<img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FbeCUTJ%2FbtqURvZeZOL%2FqljL316sxeGux63nXoXPIk%2Fimg.png" width = "300px" title="Data structure"></img>
 
 #### 1. Text
 
