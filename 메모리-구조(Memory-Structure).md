@@ -51,7 +51,7 @@ int main(void)
 }
 ```
 
-- (1) `const int constval = 30`은 __상수__이므로 __Text__영역에 저장된다.
+- (1) `const int constval = 30`은 **상수**이므로 **Text**영역에 저장된다.
 - (2) `int uninitial ` 초기화 되지 않은 **전역변수**, (3) `int initial = 30` 초기화 된 **전역변수** , (4) `static int staticval = 70` **정적변수**는 **Data**영역에 저장된다. 다만 초기화 된 변수들이 더 낮은 주소에 위치하고 모두 메모리에 올려지면 그 다음으로 초기화가 안된 변수들이 할당된다.
 - (5) 함수 `int function()`는 **Text**영역에 저장된다. 함수 내부 변수 `int functionval = 10`는 함수가 호출함과 동시에 Stack영역에 할당되고, 함수가 종료되면 해제된다.
 - (6) `int localval1 = 30`, (7) `int localval2 = 20` 두개는 메인함수의 **지역변수**이므로 **Stack**영역에 저장된다.
