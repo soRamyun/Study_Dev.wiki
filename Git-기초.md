@@ -141,6 +141,7 @@ git branch -D [branch_name]
 #### 4.8.1 원격 저장소에 추가
 ```
 git push [branch_name]
+git push origin main
 ```
 #### 4.8.2 Local에 내려받기
 ```
